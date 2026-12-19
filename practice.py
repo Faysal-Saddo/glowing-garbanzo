@@ -1,9 +1,10 @@
 a_list = [1,3,5,1,1.0,1.0,12,44,3242]
 
-a_list
 
 
-print(a_list.pop(1))
+print(len(a_list))
+print(a_list)
+print(a_list.pop(4))
 print(a_list)
 print(len(a_list))
 #print(a_list.pop()) removes and returns the last element of the list
