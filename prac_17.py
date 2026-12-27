@@ -8,7 +8,7 @@ def get_check_int(prompt):
         try:
             return(int(prompt)) 
             
-        except ValueError:
+        except ValueError:#There is also "IndexError"
             pass
     
 
