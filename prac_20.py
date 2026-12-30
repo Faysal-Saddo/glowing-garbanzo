@@ -29,16 +29,18 @@ else:
 
 
 
-"""import sys
-arg = 2
-if len(sys.argv)<arg:
-    sys.exit(f"Too few arguments, only{len(sys.argv)} except of {arg} ")
-elif len(sys.argv)>arg:
-    sys.exit(f"Too many arguments,{len(sys.argv)} except of {arg}")
 
-print("Hello, my name is",sys.argv[1])
+def sys_error(x):
+    
+    import sys
+    if len(sys.argv)<x:
+        sys.exit(f"Too few arguments, only{len(sys.argv)} except of {x} ")
+    elif len(sys.argv)>x:
+        sys.exit(f"Too many arguments,{len(sys.argv)} except of {x}")
 
-"""
+    print("Hello, my name is",sys.argv[1])
+
+
 
 
 
@@ -59,10 +61,11 @@ sys.exit()
 
 
 
-import sys
-for arg in sys.argv[1:]:
-    print(arg)
-sys.exit()
+if __name__ == "__main__":
+    import sys
+    for arg in sys.argv[1:]:
+        print(arg)
+    sys.exit
 
 
 

@@ -7,9 +7,10 @@ print("Pepperoni for small pizza = 30")
 print("Pepperoni for medium or large pizza = 50")
 print("Extra cheese for any pizza = 20")
 
-pizza_size = input("\nWhat size of pizza do you want?\n=")
-pizza_pepperoni = input("Do you want pepperoni?\n=")
-extra_cheese = input("Do you want extra cheese?\n=")
+pizza_size = input("\nWhat size of pizza do you want?\n=").casefold()
+pizza_pepperoni = input("Do you want pepperoni?\n=").casefold()
+
+extra_cheese = input("Do you want extra cheese?\n=").casefold()
 
 Bill = 0
 Price_addition_pepperoni = 0
@@ -18,7 +19,7 @@ Pizza_price = 0
 pepperoni_status = "No pepperoni"
 cheese_status ="No cheese"
 
-if  pizza_size == "small" or pizza_size== "Small":
+if  pizza_size == "small" :
     Bill = 100
     Pizza_price = 100
     
@@ -27,7 +28,7 @@ if  pizza_size == "small" or pizza_size== "Small":
         Price_addition_pepperoni = 30
         pepperoni_status = "pepperoni"
 
-elif pizza_size == "medium" or pizza_size== "Medium":
+elif pizza_size == "medium" :
     Bill = 200
     Pizza_price = 200
     if(pizza_pepperoni == "yes"):
@@ -35,7 +36,7 @@ elif pizza_size == "medium" or pizza_size== "Medium":
      Price_addition_pepperoni = 50
      pepperoni_status = "pepperoni"
 
-elif pizza_size == "large" or pizza_size== "Large":
+elif pizza_size == "large" :
     Bill = 300
     Pizza_price = 300
     if(pizza_pepperoni == "yes"):
@@ -43,7 +44,7 @@ elif pizza_size == "large" or pizza_size== "Large":
         Price_addition_pepperoni = 50
         pepperoni_status = "pepperoni"
 
-if extra_cheese == "yes" or extra_cheese == "Yes":
+if extra_cheese == "yes":
     Bill += 20
     Price_addition_cheese = 20
     cheese_status="cheese"
